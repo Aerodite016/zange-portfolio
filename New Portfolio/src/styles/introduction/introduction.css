@@ -1,0 +1,66 @@
+
+/*
+.hello-introduction, .me-introduction, .highlighted-name, .introduction-class, .contact-class {
+    margin-left: 10px;
+}
+
+*/
+.hello-introduction {
+    font-size: 100px;
+    font-family: Quantico, Arial;
+    color: rgb(196, 196, 196);
+    margin-bottom: 0;
+    padding-top: 0;
+    margin-top: 0;
+    font-weight: 400;
+    padding-top: 50px;
+}
+
+
+.me-introduction {
+    font-family: Quantico, Arial;
+    color: rgb(196, 196, 196);
+    margin-bottom: 0;
+    margin-top: 0;
+    margin-right: 10px;
+    padding-top: 0;
+    font-weight: 400;
+    font-size: 100px;
+    
+    display: flex;
+    align-items: baseline;
+}
+
+.highlighted-name {
+    font-family: Quantico, Arial;
+    color: #8400ff;
+    font-weight: 400;
+    margin-bottom: 0;
+    margin-left: 10px;
+    font-size: 100px;
+    width: auto;
+}
+
+.introduction-class {
+    text-align: left;
+    margin-left: 0px;
+    margin-bottom: 0;
+
+}
+
+.job-role-class {
+    font-family: Quantico, Arial;
+    color: rgb(158, 211, 255);
+    font-weight: 400;
+    font-size: 20px;
+    margin-left: 25px;
+    margin-top: 0px;
+    
+
+}
+
+.job-role-description {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin-right: 0px;
+}

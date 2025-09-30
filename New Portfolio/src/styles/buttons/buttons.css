@@ -1,0 +1,29 @@
+.download-button-class {
+    margin-left: 20px;
+    margin-top: 10px;
+
+}
+
+.download-button {
+    font-family: Quantico, Arial;
+    font-weight: 50px;
+    color: #ffffff;
+    background-color: rgb(86, 86, 252);
+    border: none;
+    width: 130px;
+    height: 55px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+.download-button:hover {
+    background-color: rgb(131, 216, 245);
+    opacity: 0.5;
+    color: black;
+    transition: 0.5s, background-color 0.5s, color 0.5s;
+}
+
+.download-button:active{
+    background-color: green;
+    color: black;
+}

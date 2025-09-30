@@ -1,0 +1,62 @@
+.social-class {
+    padding-top: 15px;
+    padding-left: 15px;
+    margin-top: 30px;
+    margin-left: 5px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    
+}
+
+.social-class a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.phone-class {
+    display: flex;
+    flex-direction: row;
+}
+
+.phone-number-class {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+
+.github-logo {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+.facebook-logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 20px;
+}
+
+.instagram-logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 20px;
+}
+
+.gmail-logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 20px;
+}
+
+.phone-logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 20px;
+    margin-top: 25px;
+}

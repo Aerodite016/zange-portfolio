@@ -1,0 +1,128 @@
+.tech-stack {
+    font-family: "Press Start 2P", Arial;
+    font-weight: 400;
+    font-size: 45px;
+    position: relative;
+    justify-content: center;
+    display: flex;
+    color: #63f763;
+    text-shadow:
+        0 0 30px rgb(0, 204, 255);      /* for the glow edge like border */
+    margin-top: 200px;  
+}
+
+.tech-stack-class {
+    display: flex;
+    justify-content:center;
+    flex-direction: row;
+    margin-top: 100px;
+    gap: 100px;
+    padding-right: 100px;
+
+}
+
+.html {
+    color: white;
+    font-family: "Press Start 2P", Arial;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.html-box {
+    width: 200px;
+    height: 200px;
+    border: solid;
+    border-color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    justify-content: center;
+    box-shadow: 0 0 10px 5px rgb(0, 204, 255);
+}
+
+.css {
+    color: white;
+    font-family: "Press Start 2P", Arial;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.css-box {
+    width: 200px;
+    height: 200px;
+    border: solid;
+    border-color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    justify-content: center;
+    box-shadow: 0 0 10px 5px rgb(0, 204, 255);
+}
+
+.js {
+    color: white;
+    font-family: "Press Start 2P", Arial;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.js-box {
+    width: 200px;
+    height: 200px;
+    border: solid;
+    border-color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    justify-content: center;
+    box-shadow: 0 0 10px 5px rgb(0, 204, 255);
+}
+
+.c-plus {
+    color: white;
+    font-family: "Press Start 2P", Arial;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.c-plus-box {
+    width: 200px;
+    height: 200px;
+    border: solid;
+    border-color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    justify-content: center;
+    box-shadow: 0 0 10px 5px rgb(0, 204, 255);
+}
+
+.java {
+    color: white;
+    font-family: "Press Start 2P", Arial;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.java-box {
+    width: 200px;
+    height: 200px;
+    border: solid;
+    border-color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    justify-content: center;
+    box-shadow: 0 0 10px 5px rgb(0, 204, 255);
+}
+
